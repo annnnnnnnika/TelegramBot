@@ -1,0 +1,9 @@
+# Секретные файлы
+.env
+.env.local
+.env.*.local
+
+# Файлы с токенами
+config.py
+secrets.py
+credentials.py
